@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="stories_app">Stories App</string>
+    <string name="pemograman_mobile">Pemograman Mobile</string>
+    <string name="pemrograman_mobile_adalah_cabang_dari_pengembangan_perangkat_lunak_yang_fokus_pada_menciptakan_aplikasi_yang_dapat_digunakan_pada_sistem_operasi_mobile_seperti_android_ios_atau_windows_phone_tujuan_utama_pemrograman_mobile_adalah_menyediakan_aplikasi_yang_responsif_mudah_digunakan_dan_bisa_berjalan_optimal_pada_perangkat_dengan_sumber_daya_terbatas_seperti_kapasitas_memori_dan_ukuran_layar_yang_bervariasi">Pemrograman mobile adalah cabang dari pengembangan perangkat lunak yang fokus pada menciptakan aplikasi yang dapat digunakan pada sistem operasi mobile seperti Android, iOS, atau Windows Phone. Tujuan utama pemrograman mobile adalah menyediakan aplikasi yang responsif, mudah digunakan, dan bisa berjalan optimal pada perangkat dengan sumber daya terbatas seperti kapasitas memori dan ukuran layar yang bervariasi.</string>
+    <string name="pelajari_selanjutnya">Pelajari selanjutnya</string>
+    <string name="like">Like</string>
+    <string name="share">Share</string>
+    <string name="pemrograman_mobile">Pemrograman Mobile</string>
+    <string name="pemrograman_mobile_adalah_cabang_dari_pengembangan_perangkat_lunak_yang_fokus_pada_menciptakan_aplikasi_yang_dapat_digunakan_pada_sistem_operasi_mobile_seperti_android_ios_atau_windows_phone_tujuan_utama_pemrograman_mobile_adalah_menyediakan_aplikasi_yang_responsif_mudah_digunakan_dan_bisa_berjalan_optimal_pada_perangkat_dengan_sumber_daya_terbatas_seperti_kapasitas_memori_dan_ukuran_layar_yang_bervariasii">Pemrograman mobile adalah cabang dari pengembangan perangkat lunak yang fokus pada menciptakan aplikasi yang dapat digunakan pada sistem operasi mobile seperti Android, iOS, atau Windows Phone. Tujuan utama pemrograman mobile adalah menyediakan aplikasi yang responsif, mudah digunakan, dan bisa berjalan optimal pada perangkat dengan sumber daya terbatas seperti kapasitas memori dan ukuran layar yang bervariasi.</string>
+    <string name="pelajari_selanjutnyaa">Pelajari Selanjutnya</string>
+    <string name="pelajari_selengkapnya">Pelajari Selengkapnya</string>
+</resources>
